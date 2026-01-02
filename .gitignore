@@ -1,0 +1,18 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# Build artifacts
+*.log
+
+# OS / IDE
+.DS_Store
+*.suo
+*.user
+*.opensdf
+*.log
+*.tmp
+Thumbs.db
